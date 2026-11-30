@@ -1,3 +1,5 @@
+# Before downloading
+If you download, you can use it in any terminal, and also in Buildix.
 # buildix-cli
 CLI of Buildix, used for the terminal of Buildix.
 # What is used
