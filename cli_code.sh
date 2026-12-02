@@ -11,7 +11,6 @@ Commands:
   build                 Build the project (Gradle)
   build = Kotlin        Build as Kotlin
   build = Java          Build as Java
-  nano [file]           Simple editor (nano "" opens an unnamed buffer)
   weg --help            WebGradle help
   --help                Show this help
 
